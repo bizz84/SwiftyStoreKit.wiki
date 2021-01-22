@@ -18,4 +18,12 @@
        <li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Verify-Receipt">Verify Receipt</a></li>
      </ul>
     </details>
+<li><details>
+    <summary><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Verification">Verification</a></summary>
+      <ul>
+        <li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Verify-Purchase">Purchases</a></li>
+        <li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Verify-Subscription">Subscriptions</a></li>
+      </ul>
+</details></li>
+<li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Subscription-Groups">Subscription Groups</a></li>
 </ul>
