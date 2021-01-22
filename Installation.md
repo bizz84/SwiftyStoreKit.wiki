@@ -1,4 +1,3 @@
-## Installation
 There are a number of ways to install SwiftyStoreKit for your project. Swift Package Manager, CocoaPods, and Carthage integrations are the preferred and recommended approaches.
 
 Regardless, make sure to import the project wherever you may use it:
