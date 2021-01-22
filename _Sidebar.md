@@ -26,4 +26,5 @@
       </ul>
 </details></li>
 <li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Subscription-Groups">Subscription Groups</a></li>
+<li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Troubleshooting"</a></li>
 </ul>
