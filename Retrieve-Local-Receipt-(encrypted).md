@@ -8,4 +8,4 @@ let receiptString = receiptData.base64EncodedString(options: [])
 
 ```
 
-However, the receipt file may be missing or outdated.
+However, the receipt file may be missing or outdated. You may need to [fetch the receipt](https://github.com/bizz84/SwiftyStoreKit/wiki/Fetch-Receipt-(encrypted)).
