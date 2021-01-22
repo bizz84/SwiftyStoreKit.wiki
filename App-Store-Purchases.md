@@ -1,4 +1,6 @@
-> Make sure to implement the App Startup process prior to doing this!
+*Make sure to implement the App Startup process prior to doing this!*
+
+***
 
 iOS 11 adds a new delegate method on `SKPaymentTransactionObserver`:
 
