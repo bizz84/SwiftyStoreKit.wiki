@@ -14,4 +14,5 @@
    - [Purchases](https://github.com/bizz84/SwiftyStoreKit/wiki/Verify-Purchase)
    - [Subscriptions](https://github.com/bizz84/SwiftyStoreKit/wiki/Verify-Subscription)
 - [Subscription Groups](https://github.com/bizz84/SwiftyStoreKit/wiki/Subscription-Groups)
+- [Implementation Details](https://github.com/bizz84/SwiftyStoreKit/wiki/Implementation-Details)
 - [Troubleshooting](https://github.com/bizz84/SwiftyStoreKit/wiki/Troubleshooting)
