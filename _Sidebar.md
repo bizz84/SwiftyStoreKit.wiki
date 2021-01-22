@@ -5,6 +5,7 @@
 - [Purchasing](https://github.com/bizz84/SwiftyStoreKit/wiki/Purchasing)
    - [App Store Purchases](https://github.com/bizz84/SwiftyStoreKit/wiki/App-Store-Purchases)
    - [Downloading Content](https://github.com/bizz84/SwiftyStoreKit/wiki/Downloading-Content)
+   - [Discounts](https://github.com/bizz84/SwiftyStoreKit/wiki/Discounts)
 - [Restoring](https://github.com/bizz84/SwiftyStoreKit/wiki/Restoring)
 - [Receipts](https://github.com/bizz84/SwiftyStoreKit/wiki/Verifying-Receipts)
    - [Retrieve Local Receipt (encrypted)](https://github.com/bizz84/SwiftyStoreKit/wiki/Retrieve-Local-Receipt-(encrypted))
