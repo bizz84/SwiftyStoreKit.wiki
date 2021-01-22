@@ -1,4 +1,4 @@
-Welcome to the SwiftyStoreKit wiki!
+Welcome to the SwiftyStoreKit wiki! Additional documentation for new features, implementations, and anything not covered by the README can be found here.
 
 ## Installation
 There are a number of ways to install SwiftyStoreKit for your project. Swift Package Manager, CocoaPods, and Carthage integrations are the preferred and recommended approaches.
