@@ -1,5 +1,6 @@
 <ul>
 <li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki">Home</a></li>
+<li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Installation">Installation</a></li>
 <li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/App-Startup">App Startup</a></li>
 <li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Product-Information">Product Information</a></li>
 <li><details>
