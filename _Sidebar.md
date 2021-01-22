@@ -14,6 +14,7 @@
     <summary><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Verifying-Receipts">Receipts</a></summary>
      <ul>
        <li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Retrieve-Local-Receipt-(encrypted)">Retrieve Local Receipt (encrypted)</a></li>
+       <li><a href="https://github.com/bizz84/SwiftyStoreKit/wiki/Fetch-Receipt-(encrypted)">Fetch Receipt (encrypted)</a></li>
      </ul>
     </details>
 </ul>
