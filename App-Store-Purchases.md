@@ -1,4 +1,4 @@
-*Make sure to implement the App Startup process prior to doing this!*
+*Make sure to implement the [App Startup process](https://github.com/bizz84/SwiftyStoreKit/wiki/App-Startup) prior to doing this!*
 
 ***
 
