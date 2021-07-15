@@ -1,3 +1,5 @@
+You can retrieve product information using known product IDs.
+
 ```swift
 SwiftyStoreKit.retrieveProductsInfo(["com.musevisions.SwiftyStoreKit.Purchase1"]) { result in
     if let product = result.retrievedProducts.first {
