@@ -35,7 +35,7 @@ let appleValidator = AppleReceiptValidator(service: .production, sharedSecret: "
 SwiftyStoreKit.verifyReceipt(using: appleValidator) { result in
     switch result {
     case .success(let receipt):
-        let productIds = SwiftyStoreKit.getDistinctPurchaseIds(inReceipt receipt: ReceiptInfo)
+        let productIds = SwiftyStoreKit.getDistinctPurchaseIds(inReceipt: receipt)
         let purchaseResult = SwiftyStoreKit.verifySubscriptions(productIds: productIds, inReceipt: receipt)
         switch purchaseResult {
         case .purchased(let expiryDate, let items):
